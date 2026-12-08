@@ -379,8 +379,99 @@ const preservationInitiatives = [
     status: "Organization"
   }
 
+];
 
+const festivals = [
+  {
+id:1,
+name:"Mysuru Dasara",
+location:"Mysuru",
+period:"September - October",
+image:"images/mysuru_dasara.jpg",
+short:"Mysuru Dasara is a 10-day festival celebrated in the city of Mysuru, Karnataka, India.",
+intro:"Mysuru Dasara is a 10-day festival celebrated in the city of Mysuru, Karnataka, India. It is a grand celebration of the victory of good over evil and is observed with great pomp and splendor.",
+history: `Mysore Dasara is a Royal Festival Celebrating victory of Truth over Evil. Legend has it that the Goddess Chamundeeswari or Durga slew the demon Mahishasuran on Vijayadashami day.
 
+Dasara is a 10-day festival in the region culminating on Vijayadashami or tenth day. The day marks the successful conclusion of the preceding nine days. Vijayadashami is also a day of victory of the King and his subjects, be it in a battle or day-to-day governance.
+The preceding nine days of Navarathri have celebrations starting only after six days. The sixth day is in honour of goddess Saraswathi. Eight day is dedicated to Durga and Ninth day is for Lakshmi, goddess of wealth. On tenth day a grand spectacular Procession is held which starts from Mysore Palace and ends in Bannimantap.`,
+significance:"The illuminated Mysore Palace during the Dasara celebrations draws tourists from all over the world. Nearly Rs. 1 crore every year is spent towards maintenance of its illumination alone and more than 25,000 bulbs are replaced every year just before the Dasara festivities.The elephants for the Dasara processions are also undergoing training for the grand day. 12 Dasara jumbos will march on the procession route from Mysore Palace to Bannimantap twice a day.",
+traditions:"Cultural programmes by famous artists are arranged in the Palace along with Sports, Wrestling, Poet's meet, Food Festival, Film Festival witnessed by a large number of people. Dasara Exhibition is arranged in the Doddakere Maidana, by the Karnataka Exhibition Authority, where the public and private sector industries, leading business establishments, Government departments put up their stalls to promote industrial and corporate business for months." 
+},
+{
+  id:2,
+  name:"Kannada Rajyostava",
+  location:"Karnataka",
+  period:"1st November",
+  image:"images/kannada_rajyo.jpg",
+  short:"Kannada Rajyotsava, also known as Karnataka Formation Day, is celebrated on November 1st every year.",
+  intro:"Kannada Rajyotsava, also known as Karnataka Formation Day, is celebrated on November 1st every year. It marks the day when the state of Karnataka was formed by merging all the Kannada-speaking regions of South India.",
+  history: `Kannada Rajyotsava or Karnataka Rajyotsava is celebrated on 1 November every year. This Rajyotsava is celebrated to mark the formation of Mysore State (now Karnataka) on 1 November 1956. Kannadigas celebrate this day as a national holiday, marking the merger of all Kannada-speaking areas of South India and the declaration of a single state. Rajyotsava Day is listed as a government holiday in the state of Karnataka and is celebrated by Kannadigas all over the world.
+  
+  Alur Venkataraya , known as the "Kannada Kulapurohita" , started the Karnataka Unification Movement in 1905. Before independence, the Kannada-speaking areas were divided into the Mysore State, the Bombay Province, the Madras Province, the Hyderabad State and Kodagu; about two-thirds of present-day Karnataka was outside the Mysore State.
+  
+  After independence, the demand for linguistic state formation strengthened. Based on the report of the States Reorganisation Commission in 1955, Parliament passed the States Reorganisation Act, 1956; it came into force on 1 November 1956
+  
+  On 1 November 1956, the Kannada-speaking areas of Madras State, Mumbai State and Hyderabad State, along with the entire state of Kodagu, were merged to form the vast Mysore State, and the newly formed Mysore State was divided into three regions: North Karnataka , Malenadu and Old Mysore.
+Kannada flag on an autorickshaw
+The name "Mysore" was retained as the core of the new state, as the old Mysore princely state was the central state.
+ However, in response to the demands of the people of North Karnataka, the name of the state was changed to "Karnataka" on 1 November 1973, as per the Mysore State (Alternation of Name) Act, 1973, passed by Parliament.`,
+  significance:"Kannada Rajyotsava is a day of pride for the people of Karnataka. It celebrates the unity and diversity of the state and its contributions to Indian culture, literature, and arts. The day is marked by various cultural events, flag hoisting ceremonies, and public gatherings.",
+  traditions:"Rajyotsava Day is celebrated with great enthusiasm across the state of Karnataka. Red and yellow Kannada flags are hoisted all over the state. The national anthem ' Jaya Bharata Jananiyya Tanujathe ' is sung. A procession is held with the image of Goddess Bhuvaneshwari on vehicles in government offices and several important areas .Rajyotsava is celebrated by most Hindus, Muslims and Christians in Karnataka without any religious discrimination. Processional vehicles, auto rickshaws and other vehicles are decorated with the yellow and red flags of the Kannada flag."
+
+},
+{
+  id:3,
+  name:"Hampi Utsava (Vijaya Utsava)",
+  location:"Hampi",
+  period:"",
+  image:"images/Hampi_utsava.jpg",
+  short:"Hampi Utsav is a cultural festival held in Hampi, Karnataka, India.",
+  intro:"Hampi Utsav is a cultural festival held in Hampi, Karnataka, India. It celebrates the rich heritage and history of the Vijayanagara Empire and showcases traditional music, dance, and art forms.",
+  history: `Hampi Utsava (also known as Vijaya Utsava) is Karnataka’s flagship cultural festival celebrated amid the ruins of Hampi, the former imperial capital of the Vijayanagara Empire and a UNESCO World Heritage Site. Rooted in royal festivals like Vasantotsava from the 14th to 16th centuries and revived in modern times by the Government of Karnataka, it brings the boulder-strewn landscape and historic temples alive with classical arts, folk traditions, and royal pageantry`,
+  significance:" Rather than treating the ruins as static monuments, the festival turns temples, courtyards, and open stages into active spaces for Carnatic and Hindustani music, classical and folk dance, drama, and light-and-sound shows.",
+  traditions:" Processions (Janapada Kalavahini and royal-style parades), rural sports, illuminated monuments (including the Virupaksha Temple and stone chariot), and river rituals evoke the pomp and living devotion of the Vijayanagara era."
+},{
+  id:4,
+  name:"Bengaluru Karaga Ustava",
+  location:"Bengaluru",
+  period:"March - April",
+  image:"images/Karaga.jpg",
+  short:"Bengaluru Karaga Utsava is a traditional festival celebrated in Bengaluru, Karnataka, India.",
+  intro:"Bengaluru Karaga Utsava is a traditional festival celebrated in Bengaluru, Karnataka, India. It is one of the oldest and most significant festivals in the city, dedicated to the goddess Draupadi.",
+  history: `The Bengaluru Karaga is one of the city's oldest annual festivals, celebrated over roughly nine to eleven days in March or April (around the full moon of Chaitra). Centered at the Dharmaraya Swamy Temple in central Bengaluru, it honors Draupadi as an embodiment of Adishakti (divine feminine strength) and is kept alive primarily by the Thigala (Tigala) community
+  According to local tradition, Draupadi manifested as Adishakti and created warrior sons—the Veerakumaras—to defeat the demon Timirasura. When her warriors begged her not to leave, she promised to return every year on the Chaitra full moon  Estimates place the festival's roots between roughly 300 and 800 years ago, tied to the historic Dharmaraya Swamy Temple, one of the rare temples dedicated to the Pandavas and Draupadi`,
+  significance:"The Karaga festival is a symbol of devotion, courage, and community spirit. It brings together people from different communities and backgrounds to celebrate their shared cultural heritage. A priest from the Thigala community dresses in traditional feminine attire—adorned with bangles, sindoor, and a mangalsutra—and balances a sacred pot topped with a tall floral pyramid on his head without using his hands",
+  traditions:"Rituals like Gange Puje honor water bodies and lakes, recalling Bengaluru's historical identity as a land of tanks and gardens even as the city has urbanized. During the main Pete Karaga procession through old city streets, the festival draws wide public participation and includes a long-standing custom of visiting the dargah of Hazrat Tawakkal Mastan Baba, widely regarded as a symbol of communal harmony"
+},{
+  id:5,
+  name:"Kambala",
+  location:"Dakshina Kannada",
+  period:"November - March",
+  image:"images/Kambala.jpg",
+  short:"Kambala is a traditional buffalo race held in the coastal districts of Karnataka, India.",
+  intro:"Kambala is a traditional buffalo race held in the coastal districts of Karnataka, India. It is a rural sport that has been practiced for centuries and is associated with the agricultural community.",
+  history: `Kambala is an annual festival celebrated in the Dakshina Kannada district of Karnataka. The festival involves the traditional buffalo race, a popular and unique sport among the farming community of the state.
+This yearly event is celebrated with much enthusiasm and fervour in most parts of Dakshina Kannada, including Mangalore. The Kambala festival season starts in November and lasts till March.
+The other belief regarding the origin of Kambala is that the buffalo races originated as a sport for the royal family’s amusement or pleasure.
+According to legend, the festival was started by the Hoysala Kings to see if the buffaloes could be trained and used in war. The Hoysala Kings were astonished to see the speed of the buffaloes and started racing them against one another.
+As such, this developed as a sport for the royals. Later the tradition was carried on by the feudal lords of those regions and finally it was continued by the ordinary people.
+The festival has managed to grow in popularity through the centuries. Today the age-old festival is organized on a large scale and a huge crowd gathers to participate in the celebrations. `,
+  significance:"Kambala is not only a sport but also a cultural celebration that showcases the agricultural heritage of Karnataka. It provides an opportunity for farmers to come together, celebrate their traditions, and display their skills in handling buffaloes.",
+  traditions:"The buffalo race is held on 2 muddy tracks that are placed parallel to each other. The racing tracks are normally about 120 to 160 metres in length and 8 to 12 metres in width, depending on the space available. The tracks are ploughed into a muddy field that is made slushy with water. Traditionally there used to be just one track. But now 2 tracks are used for the race, though in some areas the tradition of a single track is still followed."
+},{
+  id:6,
+  name:"Chalukya Utsava (Pattadakal Dance Festival)",
+  location:"Pattadakal",
+  period:"January - February",
+  image:"images/chalukya.jpg",
+  short:"Chalukya Utsava is a cultural festival held in Pattadakal, Karnataka, India.",
+  intro:"Chalukya Utsava is a cultural festival held in Pattadakal, Karnataka, India. It celebrates the rich heritage and history of the Chalukya dynasty and showcases traditional music, dance, and art forms.",
+  history: `The Chalukya Utsava is an annual cultural festival organized by the Department of Archaeology and Museums, Government of Karnataka. The festival is held at the Pattadakal temple complex, which is a UNESCO World Heritage Site and a significant historical site that showcases the architectural brilliance of the Chalukya dynasty.
+  The Pattadakal Dance Festival (also known as the Chalukya Utsava) is an annual classical dance and cultural festival held in Pattadakal, Karnataka—usually in January or February—set against the 7th- and 8th-century temples of the Pattadakallu UNESCO World Heritage Site along the Malaprabha River. Organized by the Government of Karnataka (including the Kannada & Culture Department and Karnataka Tourism) with the Bagalkote district administration, it pairs classical performances with local craft exhibitions and occasional tied-in events at nearby Badami and Aihole.`,
+  significance:"The festival aims to promote and preserve the rich cultural heritage of Karnataka, particularly the classical dance forms and music traditions. It provides a platform for artists to showcase their talent and for visitors to experience the vibrant cultural landscape of the region.",
+  traditions:"The festival features performances of classical dance forms such as Bharatanatyam, Kuchipudi, Kathak, and Odissi, along with traditional music concerts. It also includes workshops, exhibitions, and cultural programs that highlight the art, craft, and heritage of Karnataka."
+}
+  
 ];
 
 
@@ -603,6 +694,76 @@ function showPreservation() {
     </section>
   `;
 }
+function showFestivals() {
+  app.innerHTML = `
+    <div class="page-banner preservation-banner">
+      <div class="eyebrow"><span></span> CULTURE & TRADITIONS</div>
+      <h1>Festivals of Karnataka</h1>
+      
+    </div>
+
+    <section class="explore-area preservation-page">
+
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span></span> CELEBRATING HERITAGE</div>
+          <h2>Traditions That Bring Us Together</h2>
+          <p>
+            Discover the history, cultural significance and traditions
+            behind Karnataka's festivals.
+          </p>
+        </div>
+      </div>
+
+      <div class="preservation-grid">
+        ${festivals.map(item => `
+          <div class="preservation-card">
+
+            <img
+              class="preservation-image"
+              src="${item.image}"
+              alt="${item.name}"
+              onerror="this.style.display='none'"
+            >
+
+            <div class="preservation-card-content">
+
+              <span class="preservation-type">
+                ${item.period}
+              </span>
+
+              <h3>${item.name}</h3>
+
+              <p class="preservation-site">
+                Location: ${item.location}
+              </p>
+
+              <p>${item.short}</p>
+
+              <details class="festival-details">
+                <summary>Read More</summary>
+
+                <h4>About the Festival</h4>
+                <p>${item.intro}</p>
+
+                <h4>Historical Background</h4>
+                <p>${item.history}</p>
+
+                <h4>Cultural Significance</h4>
+                <p>${item.significance}</p>
+
+                <h4>Traditions and Celebrations</h4>
+                <p>${item.traditions}</p>
+              </details>
+
+            </div>
+          </div>
+        `).join("")}
+      </div>
+
+    </section>
+  `;
+}
 
 
 
@@ -616,6 +777,7 @@ function navigate(page) {
   else if (page === "categories") showCategories();
   else if (page === "about") showAbout();
   else if (page === "preservation")showPreservation();
+  else if (page === "festivals") showFestivals();
   setActive(page);
   window.scrollTo({top:0, behavior:"smooth"});
 }
